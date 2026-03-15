@@ -1,6 +1,6 @@
 const axios = require("axios");
 
-const API_KEY = "AIzaSyB9ZTyuiMsjiN9REpbxh_BkRY3j3HA0Tc0";
+const API_KEY = process.env.GEMINI_API_KEY;
 
 async function listModels() {
   const response = await axios.get(
